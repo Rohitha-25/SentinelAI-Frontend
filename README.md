@@ -54,12 +54,12 @@ API permission enforcement
   </tr>
 
   <tr>
-    <td>Aegis User</td>
+    <td>SentinelAI User</td>
     <td>agent:read, agent:execute</td>
   </tr>
 
   <tr>
-    <td>Aegis Admin</td>
+    <td>SentinelAI Admin</td>
     <td>agent:read, agent:execute, agent:manage</td>
   </tr>
 </table>
