@@ -1,7 +1,7 @@
-## A.E.G.I.S. — AI Enterprise Governance & Identity Security — Frontend
+## SentinelAI — AI Agent Identity & Security — Frontend
 
 ### Overview
-A.E.G.I.S. (AI Enterprise Governance & Identity Security) is an avengers-inspired security-focused multi-agent platform that demonstrates authentication, least-privilege authorization, tool governance, auditability, risk controls, PAM/JIT workflows and AI-assisted knowledge/security analysis.
+SentinelAI is an avengers-inspired security-focused multi-agent functionality platform that demonstrates authentication, least-privilege authorization, tool governance, auditability, risk controls, PAM/JIT workflows and AI-assisted knowledge/security analysis.
 
 The frontend follows a key principle:
 It presents capabilities based on the authenticated user's permissions and delegates authorization to the backend.
@@ -121,8 +121,8 @@ src/
 
 #### 1. Clone
 ```
-git clone https://github.com/Rohitha-25/Aegis-Frontend.git
-cd Aegis-Frontend
+git clone https://github.com/Rohitha-25/SentinelAI-Frontend.git
+cd SentinelAI-Frontend
 ```
 
 #### 2. Install Dependencies
@@ -144,4 +144,4 @@ npm run dev
 ```
 
 #### Related Repository
-https://github.com/Rohitha-25/Aegis-Backend
+https://github.com/Rohitha-25/SentinelAI-Backend
